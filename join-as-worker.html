@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Join as a worker — SRA</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="join">
+  <div id="site-header"></div>
+  <main class="page-wrap narrow">
+    <section class="page-intro">
+      <span class="eyebrow">For skilled workers</span>
+      <h1>Bring your work to SRA.</h1>
+      <p>Register your interest in joining the SRA worker community. This is an early-access interest form.</p>
+    </section>
+    <form class="form-card" id="worker-form">
+      <div class="field">
+        <label for="worker-name">Full name</label>
+        <input id="worker-name" name="name" required>
+      </div>
+      <div class="field">
+        <label for="worker-phone">Phone number</label>
+        <input id="worker-phone" name="phone" required placeholder="+251...">
+      </div>
+      <div class="field">
+        <label for="worker-email">Email <span class="optional">(optional)</span></label>
+        <input id="worker-email" name="email" type="email">
+      </div>
+      <div class="field">
+        <label for="worker-occupation">Main occupation</label>
+        <select id="worker-occupation" name="occupation" required>
+          <option value="">Choose your occupation</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="worker-area">Working area</label>
+        <input id="worker-area" name="area" required placeholder="e.g. Bole, Addis Ababa">
+      </div>
+      <div class="field">
+        <label for="worker-experience">Years of experience <span class="optional">(optional)</span></label>
+        <input id="worker-experience" name="experience" placeholder="e.g. 4 years">
+      </div>
+      <div class="field">
+        <label for="worker-other-occupations">Other occupations you offer <span class="optional">(optional)</span></label>
+        <input id="worker-other-occupations" name="otherOccupations" placeholder="Separate occupations with commas">
+      </div>
+      <label class="check-row">
+        <input type="checkbox" name="consent" required>
+        I agree that SRA may contact me about joining the platform.
+      </label>
+      <button class="btn btn-primary btn-full" type="submit">Register my interest</button>
+      <p class="form-note" id="worker-message">Demo mode: submissions are saved only in this browser until a form endpoint is connected.</p>
+    </form>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/freelancers-data.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

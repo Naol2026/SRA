@@ -1,0 +1,54 @@
+window.SRA_OCCUPATIONS = [
+  "Electrician", "Plumber", "Carpenter", "Painter", "Mason / Construction Worker",
+  "Home Appliance Technician", "AC / Refrigeration Technician", "Welder / Metal Fabricator",
+  "Tile Installer", "Satellite Dish / TV Installer", "Cleaner", "Mover / Loader",
+  "Mechanic", "CCTV / Security Installer", "Roofer / Waterproofing Worker"
+];
+
+window.SRA_FREELANCERS = [
+  {
+    id: "worker-001",
+    name: "Tesfaye Worku",
+    occupation: ["Electrician"],
+    area: "Bole, Addis Ababa",
+    experience: "5 years",
+    active: true,
+    certificate: "",
+    photo: "assets/worker-portrait-1.jpg",
+    contact: { phone: "0965357956", whatsapp: "", telegram: "" }
+  },
+
+  {
+    id: "worker-002",
+    name: "samuel merga",
+    occupation: ["Electrician"],
+    area: "modjo",
+    experience: "5 years",
+    active: true,
+    certificate: "",
+    photo: "assets/worker-portrait-1.jpg",
+    contact: { phone: "0965357956", whatsapp: "", telegram: "" }
+  },
+  {
+    id: "worker-003",
+    name: "Daniel Mekonnen",
+    occupation: ["Plumber"],
+    area: "Kazanchis, Addis Ababa",
+    experience: "4 years",
+    active: true,
+    certificate: "",
+    photo: "assets/worker-portrait-2.jpg",
+    contact: { phone: "", whatsapp: "", telegram: "" }
+  },
+  {
+    id: "worker-004",
+    name: "Getachew Lemu",
+    occupation: ["Carpenter"],
+    area: "Sar Bet, Addis Ababa",
+    experience: "7 years",
+    active: true,
+    certificate: "",
+    photo: "assets/worker-portrait-3.jpg",
+    contact: { phone: "", whatsapp: "", telegram: "" }
+  }
+];

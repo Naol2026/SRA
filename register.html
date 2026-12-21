@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Register — SRA</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="register">
+  <div id="site-header"></div>
+  <main class="page-wrap narrow">
+    <section class="page-intro">
+      <span class="eyebrow">Worker directory</span>
+      <h1>Register as a worker</h1>
+      <p>Submit your details to be listed on SRA after review.</p>
+    </section>
+    <form class="form-card" id="register-form">
+      <div class="field">
+        <label for="r-name">Full name</label>
+        <input id="r-name" name="name" type="text" required>
+      </div>
+      <div class="field">
+        <label for="r-phone">Phone number</label>
+        <input id="r-phone" name="phone" type="tel" required placeholder="+251...">
+      </div>
+      <div class="field">
+        <label for="r-whatsapp">WhatsApp</label>
+        <input id="r-whatsapp" name="whatsapp" type="tel" placeholder="+251...">
+      </div>
+      <div class="field">
+        <label for="r-telegram">Telegram</label>
+        <input id="r-telegram" name="telegram" type="text" placeholder="@username">
+      </div>
+      <div class="field">
+        <label for="r-email">Email (private)</label>
+        <input id="r-email" name="email" type="email">
+      </div>
+      <div class="field">
+        <label for="r-occupation">Occupation</label>
+        <select id="r-occupation" name="occupation" required></select>
+      </div>
+      <div class="field">
+        <label for="r-other">Other occupations</label>
+        <input id="r-other" name="other" type="text" placeholder="Separate with commas">
+      </div>
+      <div class="field">
+        <label for="r-experience">Years of experience</label>
+        <input id="r-experience" name="experience" type="number" min="0" max="60">
+      </div>
+      <div class="field">
+        <label for="r-area">Working area</label>
+        <input id="r-area" name="area" type="text" required placeholder="Bole, Addis Ababa">
+      </div>
+      <div class="field">
+        <label for="r-photo">Photo</label>
+        <input id="r-photo" name="photo" type="file" accept="image/*" required>
+      </div>
+      <div class="field">
+        <label for="r-certificate">Certificate link</label>
+        <input id="r-certificate" name="certificate" type="url" placeholder="https://docs.google.com/...">
+      </div>
+      <label class="check-row">
+        <input type="checkbox" name="consent" required>
+        <span>SRA may publish these details, except my email.</span>
+      </label>
+      <button class="btn btn-primary btn-full" type="submit">Register</button>
+      <p class="form-note" id="register-message" role="status">Demo mode: connect formEndpoint in js/config.js to submit centrally.</p>
+    </form>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/freelancers-data.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

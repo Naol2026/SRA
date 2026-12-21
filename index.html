@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Discover skilled workers in your area and help shape SRA.">
+  <title>SRA — Find skilled workers near you</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+  <main>
+    <section class="hero-banner">
+      <div class="hero-copy">
+        <h1>Find skilled workers near you</h1>
+        <p class="hero-subtitle">Choose a worker and contact them directly.</p>
+        <form class="hero-search" id="home-search">
+          <label class="sr-only" for="home-query">Search</label>
+          <span class="search-icon">⌕</span>
+          <input id="home-query" placeholder="What do you need done?" autocomplete="off">
+          <button type="submit">Search</button>
+        </form>
+        <div class="chips">
+          <a href="discover.html?occupation=Electrician">Electrician</a>
+          <a href="discover.html?occupation=Plumber">Plumber</a>
+          <a href="discover.html?occupation=Carpenter">Carpenter</a>
+          <a href="discover.html?occupation=Painter">Painter</a>
+        </div>
+      </div>
+      <div class="arches">
+        <img src="assets/hero-worker-reference.jpeg">
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-heading">
+        <div>
+          <h2>Popular Services</h2>
+          <p>Find a worker by the type of work you need.</p>
+        </div>
+        <a class="section-link" href="discover.html">See all <span>→</span></a>
+      </div>
+      <div class="service-grid" id="home-services"></div>
+    </section>
+
+    <section class="content-section worker-section">
+      <div class="section-heading">
+        <div>
+          <h2>Workers on SRA</h2>
+          <p>Explore worker profiles and contact them directly.</p>
+        </div>
+        <a class="section-link" href="discover.html">See all <span>→</span></a>
+      </div>
+      <div class="worker-grid" id="home-workers"></div>
+    </section>
+
+    <section class="trust-strip">
+      <span class="trust-shield">✓</span>
+      <strong>Discover local workers</strong>
+      <span>•</span>
+      <strong>Contact workers directly</strong>
+      <span>•</span>
+      <strong>Help improve SRA</strong>
+      <a href="feedback.html" aria-label="Share feedback">→</a>
+    </section>
+
+    <section class="feedback-banner">
+      <div>
+        <span class="eyebrow">Help build SRA</span>
+        <h2>Your needs should shape this marketplace.</h2>
+        <p>Tell us which services and features matter most to you.</p>
+      </div>
+      <a class="btn btn-white" href="feedback.html">Share your ideas →</a>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/freelancers-data.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
