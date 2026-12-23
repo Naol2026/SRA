@@ -62,6 +62,18 @@ window.SRA_FREELANCERS = [
     certificate: "",
     photo: "assets/worker-portrait-4.jpg",
     contact: { phone: "0999721349", whatsapp: "", telegram: "https://t.me/TSEGISH1992" }
+  },
+
+  {
+    id: "worker-06",
+    name: "Dr.Amanuel Nega",
+    occupation: ["Veterinary Technician"],
+    area: "Modjo,Bishoftu",
+    experience: "2 years",
+    active: true,
+    certificate: "",
+    photo: "assets/",
+    contact: { phone: "0985292431", whatsapp: "", telegram: "https://t.me/drAmo4" }
   }
 
 ];
