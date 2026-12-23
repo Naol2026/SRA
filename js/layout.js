@@ -22,7 +22,6 @@
           </nav>
           <div class="nav-backdrop" id="nav-backdrop"></div>
           <div class="nav-actions">
-            <a class="nav-avatar" href="feedback.html" aria-label="Share feedback">S</a>
           </div>
         </div>
       </header>`;
@@ -56,7 +55,6 @@
           <div class="footer-links">
             <a href="discover.html">Discover workers</a>
             <a href="register.html">Register</a>
-            <a href="feedback.html">Share feedback</a>
           </div>
           <small>© ${new Date().getFullYear()} SRA · Early MVP preview</small>
         </div>

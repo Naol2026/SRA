@@ -290,21 +290,6 @@
       occupations.forEach((occupation) => registerSelect.add(new Option(occupation, occupation)));
     }
 
-    const feedbackForm = $("#feedback-form");
-    feedbackForm?.addEventListener("submit", async (event) => {
-      event.preventDefault();
-      const data = Object.fromEntries(new FormData(feedbackForm).entries());
-      data.createdAt = new Date().toISOString();
-      const all = readStore("sra-feedback");
-      all.push(data);
-      writeStore("sra-feedback", all);
-      await sendToEndpoint("feedback", data);
-      feedbackForm.reset();
-      const message = $("#feedback-message");
-      message.textContent = "Thank you. Your feedback has been saved in this browser's demo storage.";
-      message.classList.add("success-text");
-    });
-
     const workerForm = $("#worker-form");
     workerForm?.addEventListener("submit", async (event) => {
       event.preventDefault();
@@ -391,6 +376,6 @@
     if (page === "favorites") renderFavorites();
     if (page === "requests") renderRequests();
     if (page === "worker") renderWorkerProfile();
-    if (["feedback", "join", "register"].includes(page)) setupForms();
+    if (["join", "register"].includes(page)) setupForms();
   })();
 })();
