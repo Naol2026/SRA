@@ -202,10 +202,8 @@
       <a class="back-link" href="discover.html">← Back to workers</a>
       <div class="id-single">
         <div id="profile-card"></div>
-        <button class="btn btn-outline btn-full" id="profile-request-button" type="button">Request this worker</button>
       </div>`;
     renderWorkers($("#profile-card"), [worker]);
-    $("#profile-request-button").addEventListener("click", () => showRequestForm(worker));
   }
 
   function showRequestForm(worker) {

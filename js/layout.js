@@ -4,7 +4,6 @@
     ["home", "Home", "index.html"],
     ["discover", "Discover", "discover.html"],
     ["favorites", "Favorites", "favorites.html"],
-    ["requests", "My Requests", "my-requests.html"],
     ["register", "Register", "register.html"]
   ];
 
