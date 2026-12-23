@@ -66,6 +66,7 @@
 
     // Occupations
     "Electrician": ["ኤሌክትሪሺያን", "Ogeessa elektirikii"],
+    "Veterinary Technician": ["የእንስሳት ሕክምና ባለሙያ", "Ogeessa fayyaa bineensotaa"],
     "Plumber": ["የቧንቧ ሠራተኛ", "Hojjetaa ujummoo"],
     "Carpenter": ["አናጺ", "Ogeessa mukaa"],
     "Painter": ["ቀለም ቀቢ", "Halluu dibaa"],

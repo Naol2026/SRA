@@ -2,7 +2,7 @@ window.SRA_OCCUPATIONS = [
   "Electrician", "Plumber", "Carpenter", "Painter", "Mason / Construction Worker",
   "Home Appliance Technician", "AC / Refrigeration Technician", "Welder / Metal Fabricator",
   "Tile Installer", "Satellite Dish / TV Installer", "Cleaner", "Mover / Loader",
-  "Mechanic", "CCTV / Security Installer", "Roofer / Waterproofing Worker"
+  "Mechanic", "CCTV / Security Installer", "Roofer / Waterproofing Worker", "Veterinary Technician"
 ];
 
 window.SRA_FREELANCERS = [
