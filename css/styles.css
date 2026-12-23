@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Ethiopic:wght@400;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Serif+4:wght@400;600;700&display=swap');
 
 :root {
@@ -496,4 +497,12 @@ main { max-width: 1450px; margin: auto; padding: 0 34px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .main-nav, .nav-backdrop, .id-card, .service-card { transition: none !important; }
+}
+
+.lang-switch {
+  padding: 6px 8px; border: 1px solid var(--line); border-radius: 9px;
+  background: #fff; color: var(--ink); font-weight: 700;
+}
+html:lang(am) body, html:lang(am) h1, html:lang(am) h2, html:lang(am) h3 {
+  font-family: 'Noto Serif Ethiopic', serif;
 }
