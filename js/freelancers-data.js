@@ -26,7 +26,7 @@ window.SRA_FREELANCERS = [
     experience: "5 years",
     active: true,
     certificate: "",
-    photo: "assets/worker-portrait-1.jpg",
+    photo: "assets/worker-portrait-5.jpg",
     contact: { phone: "0965357956", whatsapp: "", telegram: "" }
   },
   {
@@ -50,5 +50,18 @@ window.SRA_FREELANCERS = [
     certificate: "",
     photo: "assets/worker-portrait-3.jpg",
     contact: { phone: "", whatsapp: "", telegram: "" }
+  },
+
+  {
+    id: "worker-05",
+    name: "tsgaye getahun",
+    occupation: ["Electrician"],
+    area: "Modjo",
+    experience: "3 years",
+    active: true,
+    certificate: "",
+    photo: "assets/worker-portrait-4.jpg",
+    contact: { phone: "0999721349", whatsapp: "", telegram: "https://t.me/TSEGISH1992" }
   }
+
 ];
