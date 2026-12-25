@@ -76,7 +76,7 @@ window.SRA_FREELANCERS = [
     contact: { phone: "0985292431", whatsapp: "", telegram: "https://t.me/drAmo4" }
   },
     {
-    id: "worker-06",
+    id: "worker-07",
     name: "samuel bedada",
     occupation: ["Plumber"],
     area: "Modjo",
