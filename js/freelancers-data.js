@@ -72,8 +72,19 @@ window.SRA_FREELANCERS = [
     experience: "2 years",
     active: true,
     certificate: "",
-    photo: "assets/",
+    photo: "assets/worker-portrait-6.jpg",
     contact: { phone: "0985292431", whatsapp: "", telegram: "https://t.me/drAmo4" }
+  },
+    {
+    id: "worker-06",
+    name: "samuel bedada",
+    occupation: ["Plumber"],
+    area: "Modjo",
+    experience: "2 years",
+    active: true,
+    certificate: "",
+    photo: "assets/worker-portrait-7.jpg",
+    contact: { phone: "0928300174", whatsapp: "", telegram: "" }
   }
 
 ];
