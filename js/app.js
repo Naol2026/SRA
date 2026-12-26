@@ -305,10 +305,30 @@
       message.classList.add("success-text");
     });
 
-    const registerForm = $("#register-form");
+  const registerForm = $("#register-form");
     registerForm?.addEventListener("submit", async (event) => {
       event.preventDefault();
       const message = $("#register-message");
+
+      const fdCheck = new FormData(registerForm);
+      const name = (fdCheck.get("name") || "").trim();
+      const occupationVal = (fdCheck.get("occupation") || "").trim();
+      const years = (fdCheck.get("experience") || "").trim();
+      const area = (fdCheck.get("area") || "").trim();
+      const phone = (fdCheck.get("phone") || "").trim();
+      const telegram = (fdCheck.get("telegram") || "").trim();
+      const whatsapp = (fdCheck.get("whatsapp") || "").trim();
+      const email = (fdCheck.get("email") || "").trim();
+
+      if (!name || !occupationVal || !years || !area) {
+        message.textContent = "Please fill in name, occupation, years of experience, and working area.";
+        return;
+      }
+      if (!phone && !telegram && !whatsapp && !email) {
+        message.textContent = "Please provide at least one contact method: phone, Telegram, WhatsApp, or email.";
+        return;
+      }
+
       const endpoint = window.SRA_CONFIG?.formEndpoint;
       if (!endpoint) {
         message.textContent = "Not sent: registration endpoint is not connected yet.";
@@ -325,7 +345,7 @@
           data.photoData = await shrinkPhoto(file);
         }
         delete data.photo;
-        delete data.email;
+
         data.occupation = [data.occupation, data.other].filter(Boolean).join(", ");
         if (data.experience) data.experience = `${data.experience} years`;
         const response = await fetch(endpoint, {
